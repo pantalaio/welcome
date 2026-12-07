@@ -3,9 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
   <title>pantala.io</title>
   <link rel="icon" href="img/favicon.png">
   <style>
+    /* Light by default; dark when the visitor's system is set to dark. */
+    :root { --bg: #fefefe; --text: #6b6b6b; --line: #ececec; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #121212; --text: #a3a3a3; --line: #2a2a2a; }
+    }
     html, body {
       height: 100%;
       margin: 0;
@@ -13,8 +19,8 @@
     body {
       display: flex;
       flex-direction: column;
-      background: #fefefe;
-      color: #6b6b6b;
+      background: var(--bg);
+      color: var(--text);
       font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
     }
     main {
@@ -30,14 +36,21 @@
       object-fit: contain;
     }
     footer {
-      border-top: 1px solid #ececec;
+      position: relative;
+      border-top: 1px solid var(--line);
       padding: 20px max(5vw, 20px);
       font-size: 13px;
       line-height: 1.5;
     }
-    /* "Company" sits after the copyright and opens the details below it. */
-    details { display: inline; margin-left: 16px; }
-    summary { display: inline; cursor: pointer; text-decoration: underline; }
+    /* "Company" sits on the right, level with the copyright, and opens the details below both. */
+    summary {
+      position: absolute;
+      top: 20px;
+      right: max(5vw, 20px);
+      cursor: pointer;
+      list-style: none;
+      text-decoration: underline;
+    }
     summary::-webkit-details-marker { display: none; }
     /* Each part wraps as a whole on a phone. */
     address {
@@ -52,7 +65,10 @@
 </head>
 <body>
   <main>
-    <img src="img/logo.webp" width="1200" height="800" alt="pantala.io">
+    <picture>
+      <source srcset="img/logo-dark.webp" media="(prefers-color-scheme: dark)">
+      <img src="img/logo.webp" width="1200" height="800" alt="pantala.io">
+    </picture>
   </main>
   <!-- Who runs the site, as Czech law requires (§ 435 of the Civil Code, Act 89/2012 Sb.),
        one click away behind "Company".
