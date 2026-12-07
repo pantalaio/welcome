@@ -35,11 +35,16 @@
       font-size: 13px;
       line-height: 1.5;
     }
+    /* "Company" sits after the copyright and opens the details below it. */
+    details { display: inline; margin-left: 16px; }
+    summary { display: inline; cursor: pointer; text-decoration: underline; }
+    summary::-webkit-details-marker { display: none; }
     /* Each part wraps as a whole on a phone. */
     address {
       display: flex;
       flex-wrap: wrap;
       gap: 4px 16px;
+      margin-top: 12px;
       font-style: normal;
     }
     a { color: inherit; }
@@ -49,16 +54,21 @@
   <main>
     <img src="img/logo.webp" width="1200" height="800" alt="pantala.io">
   </main>
-  <!-- Who runs the site, as Czech law requires (§ 435 of the Civil Code, Act 89/2012 Sb.).
+  <!-- Who runs the site, as Czech law requires (§ 435 of the Civil Code, Act 89/2012 Sb.),
+       one click away behind "Company".
        The same words as the app's sign-in page: web/components/brand/company.ts in pantalaio/app.
        A VAT ID (DIČ) joins them once the company is VAT-registered. -->
   <footer>
-    <address>
-      <span>© 2026 Pantala s.r.o., Terasová 2930/16, Žabovřesky, 616 00 Brno</span>
-      <span>Company ID (IČO): 30265444</span>
-      <span>Registered in the Commercial Register kept by the Regional Court in Brno, Section C, File 155002</span>
-      <a href="mailto:company@pantala.io">company@pantala.io</a>
-    </address>
+    <span>© 2026 Pantala s.r.o.</span>
+    <details>
+      <summary>Company</summary>
+      <address>
+        <span>Pantala s.r.o., Terasová 2930/16, Žabovřesky, 616 00 Brno</span>
+        <span>Company ID (IČO): 30265444</span>
+        <span>Registered in the Commercial Register kept by the Regional Court in Brno, Section C, File 155002</span>
+        <a href="mailto:company@pantala.io">company@pantala.io</a>
+      </address>
+    </details>
   </footer>
 </body>
 </html>
