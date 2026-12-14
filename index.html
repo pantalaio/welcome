@@ -126,13 +126,7 @@
     .ai { margin: 20px 0 clamp(24px, 3vw, 34px); padding-left: 16px; border-left: 3px solid var(--primary); font-size: 16px; line-height: 1.6; max-width: 54ch; }
     .ai p { margin: 0 0 12px; }
     .ai p:last-child { margin-bottom: 0; }
-    .ai b, .enterprise b { color: var(--ink); }
-    .enterprise { margin-top: clamp(40px, 6vw, 80px); padding-top: clamp(28px, 4vw, 44px); border-top: 1px solid var(--line); }
-    .enterprise h2 { margin: 0 0 20px; color: var(--ink); font-size: clamp(20px, 2.4vw, 26px); letter-spacing: -0.01em; }
-    .enterprise ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 16px; }
-    .enterprise li { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 20px 22px; }
-    .enterprise li b { display: block; font-size: 18px; margin-bottom: 6px; }
-    .enterprise li span { font-size: 15px; line-height: 1.5; }
+    .ai b { color: var(--ink); }
     .cta { display: flex; flex-wrap: wrap; gap: 12px 16px; align-items: center; }
     .ghost { display: inline-flex; align-items: center; min-height: 52px; padding: 0 26px; border-radius: 999px; border: 1px solid var(--line); color: var(--ink); font-size: 17px; font-weight: 600; text-decoration: none; background: var(--card); }
 
@@ -198,8 +192,9 @@
         <p class="lead">Business travel and expenses. The easy way.</p>
         <div class="ai">
           <p><b>Bring your own AI.</b> pantala.io connects to Claude, ChatGPT and any other assistant over an open standard.</p>
-          <p>The tools your company already uses can plan trips and file expenses, and never get round an approval.</p>
-          <p><b>Ready for the enterprise.</b> People sign in with your company’s single sign-on, accounts follow your directory, and every change leaves a trail.</p>
+          <p><b>Everything a trip needs.</b> Requests, approvals, allowances by the law, receipts and claims, on the web and on your phone.</p>
+          <p><b>Fits what you run.</b> SAP for cost centres, postings and payroll; your company directory for people.</p>
+          <p><b>Ready for the enterprise.</b> SSO, SCIM and audit trails from the first day.</p>
         </div>
         <div class="cta"><a class="signin big" href="mailto:company@pantala.io?subject=Early%20access%20to%20pantala.io">Request early access</a><a class="ghost" href="https://apps.pantala.io">Sign in</a></div>
       </div>
@@ -243,15 +238,6 @@
       </div>
     </section>
 
-    <!-- What a company's IT asks first. -->
-    <section class="wrap enterprise" aria-labelledby="ent">
-      <h2 id="ent">Enterprise-ready from the first day</h2>
-      <ul>
-        <li><b>SSO</b><span>Single sign-on with your company’s identity provider. No new passwords, and nobody registers by themselves.</span></li>
-        <li><b>SCIM</b><span>People are added, changed and removed from your directory automatically. Who leaves the company loses access at once.</span></li>
-        <li><b>Audit trails</b><span>Every request, decision and change is recorded: who, when and why, by a person or by an AI agent.</span></li>
-      </ul>
-    </section>
   </main>
   <!-- Who runs the site, as Czech law requires (§ 435 of the Civil Code, Act 89/2012 Sb.),
        one click away behind "Company".
