@@ -52,7 +52,7 @@
     .logo .mark img { height: var(--h); }
     .logo .name img { height: calc(var(--h) * 0.6); margin-bottom: calc(var(--h) * -0.144); }
     /* The way in to the app. A link drawn as a button: at least 44 px high, to be easy to hit. */
-    .signin {
+    .button {
       display: inline-flex;
       align-items: center;
       justify-content: center;
@@ -66,8 +66,8 @@
       text-decoration: none;
       white-space: nowrap;
     }
-    .signin.big { min-height: 52px; padding: 0 30px; font-size: 17px; }
-    .signin:hover { filter: brightness(1.08); }
+    .button.big { min-height: 52px; padding: 0 30px; font-size: 17px; }
+    .button:hover { filter: brightness(1.08); }
     a:focus-visible, summary:focus-visible { outline: 3px solid var(--soft); outline-offset: 3px; }
     main {
       flex: 1;
@@ -128,7 +128,6 @@
     .ai p:last-child { margin-bottom: 0; }
     .ai b { color: var(--ink); }
     .cta { display: flex; flex-wrap: wrap; gap: 12px 16px; align-items: center; }
-    .ghost { display: inline-flex; align-items: center; min-height: 52px; padding: 0 26px; border-radius: 999px; border: 1px solid var(--line); color: var(--ink); font-size: 17px; font-weight: 600; text-decoration: none; background: var(--card); }
 
     /* The example: a chat with the assistant. A picture of a conversation, not a working one. */
     .chat { background: var(--card); border: 1px solid var(--line); border-radius: 28px; overflow: hidden; box-shadow: 0 18px 50px rgb(0 0 0 / 0.10); font-size: 15px; line-height: 1.45; }
@@ -182,7 +181,6 @@
         <img src="img/logo-name.svg" alt="">
       </picture>
     </div>
-    <a class="signin" href="https://apps.pantala.io">Sign in</a>
   </header>
   <main>
     <section class="wrap split">
@@ -196,7 +194,7 @@
           <p><b>Fits your landscape.</b> Integration with SAP, other ERP and HR systems. Cost objects, postings, payroll and people data stay in sync.</p>
           <p><b>Ready for the enterprise.</b> SSO, SCIM and audit trails from the first day.</p>
         </div>
-        <div class="cta"><a class="signin big" href="mailto:company@pantala.io?subject=Early%20access%20to%20pantala.io">Request early access</a><a class="ghost" href="https://apps.pantala.io">Sign in</a></div>
+        <div class="cta"><a class="button big" href="mailto:company@pantala.io?subject=Early%20access%20to%20pantala.io">Request early access</a></div>
       </div>
 
       <!-- An example conversation. Read out as one picture with a description; the bubbles are decoration. -->
