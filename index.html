@@ -35,14 +35,14 @@
       align-items: center;
       justify-content: space-between;
       gap: 16px;
-      padding: 18px max(5vw, 20px);
+      padding: clamp(16px, 2.4vw, 28px) max(5vw, 20px);
       border-bottom: 1px solid var(--line);
     }
     /* The logo: the symbol, and the name beside it. The symbol's foot and the letters' baseline are
        one line, so the tail of the p hangs under it. --h is the symbol's height; the name is 0.6 of
        it, and 76% of the name's picture is above its baseline. */
     .logo {
-      --h: clamp(38px, 6vw, 53px);
+      --h: clamp(44px, 8vw, 80px);
       display: flex;
       align-items: flex-end;
       gap: calc(var(--h) * 0.32);
